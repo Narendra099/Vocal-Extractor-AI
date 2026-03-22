@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchaudio
+demucs
+deepfilternet
+pedalboard
+librosa
+soundfile
